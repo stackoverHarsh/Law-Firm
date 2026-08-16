@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lexis &amp; Co. | Strategic Legal Counsel</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500&amp;family=Playfair+Display:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+<!-- Tailwind Config -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#e1dfdf",
+                        "on-tertiary-fixed-variant": "#484645",
+                        "surface-tint": "#5f5e5e",
+                        "on-background": "#1a1c1c",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#c4c7c7",
+                        "on-secondary-fixed-variant": "#464747",
+                        "secondary-fixed": "#e4e2e2",
+                        "inverse-on-surface": "#f0f1f1",
+                        "surface-dim": "#dadada",
+                        "surface-container": "#eeeeee",
+                        "on-surface-variant": "#444748",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#cac6c3",
+                        "secondary": "#5e5e5e",
+                        "tertiary-container": "#1d1b1a",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed": "#1d1b1a",
+                        "outline": "#747878",
+                        "on-primary-fixed-variant": "#474646",
+                        "surface": "#f9f9f9",
+                        "tertiary-fixed": "#e6e1df",
+                        "tertiary": "#000000",
+                        "primary": "#000000",
+                        "on-secondary": "#ffffff",
+                        "inverse-surface": "#2f3131",
+                        "error": "#ba1a1a",
+                        "background": "#f9f9f9",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#1c1b1b",
+                        "surface-bright": "#f9f9f9",
+                        "on-primary-container": "#858383",
+                        "on-surface": "#1a1c1c",
+                        "on-tertiary-container": "#868381",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#e2e2e2",
+                        "on-primary-fixed": "#1c1b1b",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#e5e2e1",
+                        "surface-container-low": "#f3f3f3",
+                        "inverse-primary": "#c8c6c5",
+                        "on-secondary-container": "#626262",
+                        "surface-container-highest": "#e2e2e2",
+                        "secondary-fixed-dim": "#c7c6c6",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "surface-container-high": "#e8e8e8",
+                        "primary-fixed-dim": "#c8c6c5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "none": "0px"
+                    },
+                    "spacing": {
+                        "container-max": "1200px",
+                        "margin-mobile": "24px",
+                        "margin-desktop": "64px",
+                        "gutter": "32px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "300" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "400" }],
+                        "display-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "400" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "300" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary selection:text-on-primary overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="w-full top-0 border-b border-outline-variant bg-background z-50 relative">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-8 max-w-container-max mx-auto transition-all duration-200">
+<a class="font-headline-sm text-headline-sm tracking-tighter text-primary" href="#">Lexis &amp; Co.</a>
+<div class="hidden md:flex gap-12 items-center">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:opacity-60 transition-opacity duration-300" href="#">Practice Areas</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:opacity-60 transition-opacity duration-300" href="#">Our Team</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:opacity-60 transition-opacity duration-300" href="#">Insights</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:opacity-60 transition-opacity duration-300" href="#">Contact</a>
+</div>
+<a class="hidden md:inline-block font-label-caps text-label-caps text-primary border border-primary px-6 py-3 hover:bg-primary hover:text-on-primary transition-colors duration-300 rounded-none" href="#contact">Consultation</a>
+<button aria-label="Menu" class="md:hidden text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-24 md:py-32 lg:py-40 border-b border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-9 lg:col-span-8">
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-8">
+                        Strategic Legal Counsel for Enterprises
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-16">
+                        We provide high-stakes representation and precise corporate advisory for industry leaders. A singular focus on resolving complex legal challenges with unparalleled discretion and authority.
+                    </p>
+<a class="inline-flex items-center gap-2 font-label-caps text-label-caps text-primary border-b border-primary pb-1 hover:opacity-60 transition-opacity duration-300 uppercase tracking-widest" href="#contact">
+                        Schedule a Consultation
+                        <span class="material-symbols-outlined text-[16px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Practice Areas (Editorial List Layout) -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-24 border-b border-outline-variant">
+<div class="mb-16">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Areas of Expertise</span>
+</div>
+<div class="flex flex-col">
+<a class="group border-t border-outline-variant py-8 md:py-12 flex justify-between items-center transition-all duration-300 hover:pl-4" href="#">
+<h2 class="font-headline-md text-headline-md text-primary">Corporate Formation</h2>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" data-icon="arrow_outward">arrow_outward</span>
+</a>
+<a class="group border-t border-outline-variant py-8 md:py-12 flex justify-between items-center transition-all duration-300 hover:pl-4" href="#">
+<h2 class="font-headline-md text-headline-md text-primary">Mergers &amp; Acquisitions</h2>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" data-icon="arrow_outward">arrow_outward</span>
+</a>
+<a class="group border-t border-outline-variant py-8 md:py-12 flex justify-between items-center transition-all duration-300 hover:pl-4" href="#">
+<h2 class="font-headline-md text-headline-md text-primary">Intellectual Property</h2>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" data-icon="arrow_outward">arrow_outward</span>
+</a>
+<a class="group border-t border-b border-outline-variant py-8 md:py-12 flex justify-between items-center transition-all duration-300 hover:pl-4" href="#">
+<h2 class="font-headline-md text-headline-md text-primary">Commercial Litigation</h2>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" data-icon="arrow_outward">arrow_outward</span>
+</a>
+</div>
+</section>
+<!-- Trust Signals -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-16 border-b border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-3">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Recognized By</span>
+</div>
+<div class="md:col-span-9 flex flex-wrap gap-x-16 gap-y-8 opacity-60 grayscale">
+<!-- Typographic logos to maintain minimalism -->
+<span class="font-headline-sm text-headline-sm text-primary tracking-tight">Chambers &amp; Partners</span>
+<span class="font-headline-sm text-headline-sm text-primary tracking-tight italic">The Legal 500</span>
+<span class="font-headline-sm text-headline-sm text-primary tracking-tight uppercase">Martindale-Hubbell</span>
+</div>
+</div>
+</section>
+<!-- Attorney Profiles -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-24 border-b border-outline-variant">
+<div class="mb-16 md:mb-24 flex justify-between items-end">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Partners</span>
+<a class="hidden md:inline-flex items-center gap-2 font-label-caps text-label-caps text-primary border-b border-primary pb-1 hover:opacity-60 transition-opacity duration-300 uppercase tracking-widest" href="#">
+                    View Full Team
+                </a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Profile 1 -->
+<div class="group cursor-pointer">
+<div class="w-full aspect-[3/4] mb-6 overflow-hidden bg-surface-variant border border-outline-variant">
+<img class="w-full h-full object-cover filter grayscale group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A striking, high-contrast monochrome portrait of a distinguished male legal professional in his 50s. The lighting is dramatic and studio-quality, emphasizing the sharp lines of his tailored dark suit and crisp white shirt against a pristine, solid light-gray background. The mood is authoritative, precise, and sophisticated, perfectly aligned with a high-end corporate law firm aesthetic. The aesthetic relies entirely on grayscale tones, completely devoid of warm colors or soft elements, embodying stark editorial minimalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkjsviRiLzIvTi4T8Xp_JbQ-H30x6gWi8RXVxY7WQ-cc9V0A7uNdLpO2JUNUXmCFM4trMqoDqwifGRZTEQGGruuTXbBQOaw9SnUcvKHbaWEGcRJ34LUFmZMHTrfzPc4KUyca_5q-Y4rxRbNvrlUys9X0lhPUlmxqAi4fKqPBBB5LWNZH_lwoOfo0XCFv5yLq1Mv5heIvmNKrxw64AXMPM3CSDPr66n5Ibx7aSl7ncxHhi6J2r9uIoI4A"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Jonathan Lexis</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Managing Partner, M&amp;A</p>
+</div>
+<!-- Profile 2 -->
+<div class="group cursor-pointer">
+<div class="w-full aspect-[3/4] mb-6 overflow-hidden bg-surface-variant border border-outline-variant">
+<img class="w-full h-full object-cover filter grayscale group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A striking, high-contrast monochrome portrait of an elegant female legal professional in her 40s. The lighting is crisp and directional, casting subtle shadows that highlight her structured blazer and minimalist aesthetics. She stands against a stark, untextured white background. The overall mood conveys sharp intellect, unyielding authority, and modern luxury. The image is strictly black and white, avoiding any decorative gradients or background clutter to maintain a highly editorial, premium corporate identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXrK18EOcdAMMbUBp6NAPzt74_MX0PbyW0Ym9GRzkC5uNQxtlioObH5ThSwDe9hrDRiFZ7OrDwKlWd21f-p8BPgrPmti-dTxgTk--_84i1y87zJEk0gTRSe4U8M1MndA8KSmeKlcy2SLhlSgC6yw4h4HElwBn5buLDTFCDJ4-YhceQZWr54QjVbJvWUm16aJ3W_gbInm2IIHYXVnlvE23_wL3u7yAYKtnntRXO1Gq_zS_8dM82PPezcQ"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Eleanor Vance</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Partner, Litigation</p>
+</div>
+<!-- Profile 3 -->
+<div class="group cursor-pointer">
+<div class="w-full aspect-[3/4] mb-6 overflow-hidden bg-surface-variant border border-outline-variant">
+<img class="w-full h-full object-cover filter grayscale group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A striking, high-contrast monochrome portrait of a sharp, modern male legal professional in his late 30s. He wears a meticulously tailored suit with a minimalist tie. The studio lighting is bright and high-key, illuminating him against a pure, bright white background, creating an almost stark separation. The aesthetic strictly adheres to flat layering and editorial minimalism, using deep charcoal blacks and brilliant whites to project confidence, discretion, and elite corporate power." src="https://lh3.googleusercontent.com/aida-public/AB6AXuArxEXQXIdW1JbtVehKxNYAPvoYtbNNcmGH2ZvDpSxBoKvGBTlpB3gH0Y-gTMD80NXVn_NQp2G9OllQuOb9oyrzvK0iawBOmFcMS31pFQ45XiHtNPnPYRksrcg_lDXrBjhRkyhvehnQ7QZBxPpJaLxHk9tWuV7dA4RNV-vij7f176Rjj29VViii64NeJ828Xv0AIzfkPQhxCJUMCloaWSz3qW-fDAPHEKadYwnQxw3a5HieAA9lGoy3Bg"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Marcus Sterling</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Partner, IP Law</p>
+</div>
+</div>
+<a class="md:hidden inline-flex mt-12 items-center gap-2 font-label-caps text-label-caps text-primary border-b border-primary pb-1 hover:opacity-60 transition-opacity duration-300 uppercase tracking-widest" href="#">
+                View Full Team
+            </a>
+</section>
+<!-- Contact Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-24 md:py-32" id="contact">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-5 mb-16 md:mb-0">
+<h2 class="font-display-lg-mobile text-display-lg-mobile md:font-headline-md md:text-headline-md text-primary mb-8">
+                        Inquiries
+                    </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-12 max-w-sm">
+                        To arrange a confidential consultation, please submit your inquiry. Our offices will respond within 24 hours.
+                    </p>
+<div class="flex flex-col gap-6">
+<div>
+<span class="block font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-2">New York Office</span>
+<p class="font-body-md text-body-md text-primary">100 Park Avenue, Floor 42<br/>New York, NY 10017</p>
+</div>
+<div>
+<span class="block font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-2">Direct Line</span>
+<p class="font-body-md text-body-md text-primary">+1 (212) 555-0198</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-6 md:col-start-7">
+<form class="flex flex-col gap-8">
+<div class="relative">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-2" for="name">Full Name</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant py-2 px-0 font-body-md text-body-md text-primary focus:ring-0 focus:border-primary transition-colors rounded-none placeholder:text-outline-variant" id="name" placeholder="Enter your full name" type="text"/>
+</div>
+<div class="relative">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-2" for="email">Email Address</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant py-2 px-0 font-body-md text-body-md text-primary focus:ring-0 focus:border-primary transition-colors rounded-none placeholder:text-outline-variant" id="email" placeholder="Enter your corporate email" type="email"/>
+</div>
+<div class="relative">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-2" for="message">Nature of Inquiry</label>
+<textarea class="w-full bg-transparent border-0 border-b border-outline-variant py-2 px-0 font-body-md text-body-md text-primary focus:ring-0 focus:border-primary transition-colors rounded-none placeholder:text-outline-variant resize-none" id="message" placeholder="Briefly describe your legal matter" rows="3"></textarea>
+</div>
+<button class="bg-primary text-on-primary font-label-caps text-label-caps uppercase tracking-widest py-4 px-8 mt-4 rounded-none hover:bg-secondary transition-colors duration-300 self-start" type="submit">
+                            Submit Inquiry
+                        </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bottom-0 border-t border-outline-variant bg-background">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter w-full px-margin-mobile md:px-margin-desktop py-16 max-w-container-max mx-auto">
+<div class="md:col-span-1 mb-8 md:mb-0">
+<span class="block font-headline-sm text-headline-sm text-primary mb-4">Lexis &amp; Co.</span>
+<p class="font-body-md text-body-md text-on-tertiary-fixed-variant">
+                    © 2024 Lexis &amp; Co. All rights reserved. Professional Legal Corporation.
+                </p>
+</div>
+<div class="md:col-span-1 md:col-start-3">
+<ul class="flex flex-col gap-4">
+<li><a class="font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div class="md:col-span-1">
+<ul class="flex flex-col gap-4">
+<li><a class="font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-primary transition-colors" href="#">Disclosures</a></li>
+<li><a class="font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-primary transition-colors" href="#">Accessibility</a></li>
+<li><a class="font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-primary transition-colors" href="#">Sitemap</a></li>
+</ul>
+</div>
+</div>
+</footer>
+</body></html>
